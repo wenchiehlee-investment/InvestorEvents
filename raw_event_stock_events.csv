@@ -1,73 +1,139 @@
 ﻿類別,子類別,事件名稱,開始日期,結束日期,備註,Link1,Link2,download_timestamp,process_timestamp
-市場結構,市場開放,台灣開放QFII(合格外國機構投資者)額度,1990-12-28,1996-03-01,逐步開放外資投資台股，引導大量國際資金進入台灣市場，對台股長期發展影響深遠。,https://www.twse.com.tw/zh/page/products/reference/history_policy.html,https://www.taiwan-insurance.com.tw/history.htm,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,美國證券交易委員會(SEC)實施熔斷機制,1997-10-27,1997-10-27,首次因市場劇烈波動觸發熔斷機制，旨在防止市場恐慌性拋售，維持市場穩定。,https://www.sec.gov/rules/concept/s73507/cmaharaj0908.pdf,https://en.wikipedia.org/wiki/Circuit_breaker_(financial_markets)#United_States,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,指數調整,台股首次納入MSCI新興市場指數,1996-09-03,1996-09-03,初步以50%權重納入，引發長期外資流入趨勢,https://www.msci.com/our-solutions/index-profiles/market-classification,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,市場開放,台灣正式開放外資(QFII)制度,1991-01-01,1991-01-01,開啟台股國際化進程，外資開始成為市場主導力量,https://www.sfb.gov.tw/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,台股實施盤中零股交易,2020-10-26,2020-10-26,大幅降低年輕族群與散戶進入門檻，推升高價股流動性,https://www.twse.com.tw/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,美國股市因新冠疫情多次觸發熔斷機制,2020-03-09,2020-03-16,3月內發生4次熔斷，市場極度恐慌後引發無限量QE救市,https://www.cnbc.com/2020/03/16/sp-500-drops-7percent-at-the-open-triggering-another-trading-halt.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,指數調整,特斯拉納入標普500指數,2020-12-21,2020-12-21,引發歷史上最大規模的被動基金調整與買入潮,https://www.reuters.com/article/idUSKBN28V0D7/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,市場開放,比特幣現貨ETF在美國獲批交易,2024-01-10,2024-01-10,加密貨幣正式進入主流金融體系，吸引機構資金湧入,https://www.reuters.com/technology/us-sec-approves-bitcoin-etfs-historic-move-crypto-2024-01-10/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,台灣證所稅爭議引發成交量急凍,2012-04-01,2015-11-17,推動復徵證所稅導致大戶出走，市場出現窒息量,https://www.businesstoday.com.tw/article/category/80392/post/201205240039/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,Cisco Systems正式上市,1990-02-16,1990-02-16,互聯網硬體龍頭，定義1990年代科技股牛市,https://www.bloomberg.com/quote/CSCO:US,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,Netscape上市引發網際網路熱潮,1995-08-09,1995-08-09,首日股價翻倍，被視為網際網路泡沫的起點,https://www.nytimes.com/1995/08/10/business/company-reports-netscape-s-ipo-is-a-huge-success.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,Google以荷蘭式拍賣正式上市,2004-08-19,2004-08-19,打破華爾街承銷慣例，開啟搜尋引擎與AI霸權時代,https://www.reuters.com/article/idUSN19225732/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,Facebook正式上市,2012-05-18,2012-05-18,當時規模最大的科技IPO，確立社群媒體估值基準,https://www.cnbc.com/id/47475141,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,阿里巴巴在紐約證交所掛牌上市,2014-09-19,2014-09-19,募資250億美元創全球紀錄，引發中概股投資熱潮,https://www.reuters.com/article/idUSKBN0HE0Y3/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,Arm正式在納斯達克重新上市,2023-09-14,2023-09-14,2023年最大規模IPO，反映市場對半導體IP的極高需求,https://www.cnbc.com/2023/09/14/arm-ipo-stock-starts-trading-on-nasdaq.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,股票分割,蘋果公司實施7比1股票分割,2014-06-09,2014-06-09,降低每股單價吸引散戶，分割後股價持續上漲,https://www.apple.com/newsroom/2014/04/23/Apple-Reports-Second-Quarter-Results/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,股票分割,輝達實施10比1股票分割,2024-06-07,2024-06-07,股價衝破1200美元後分割，進一步推升AI概念股熱度,https://www.cnbc.com/2024/05/22/nvidia-announces-10-for-1-stock-split-increases-quarterly-dividend.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,股票分割,特斯拉實施5比1股票分割,2020-08-31,2020-08-31,引發散戶跟風買入，分割後股價短期漲幅驚人,https://www.reuters.com/article/idUSKCN2572X2/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大購併,美國線上(AOL)與時代華納購併案,2000-01-10,2000-01-10,歷史上最大的購併案，被視為網路泡沫巔峰的象徵,https://www.nytimes.com/2000/01/11/business/aol-and-time-warner-to-merge-in-165-billion-stock-transaction.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大購併,博通(Broadcom)完成購併VMware,2023-11-22,2023-11-22,半導體業跨足軟體服務的最大規模收購之一,https://www.reuters.com/technology/broadcom-receives-final-regulatory-approval-complete-vmware-acquisition-2023-11-21/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大購併,迪士尼收購21世紀福斯資產,2019-03-20,2019-03-20,重塑好萊塢與影音串流市場格局，強化IP價值,https://www.cnbc.com/2019/03/20/disney-closes-fox-acquisition.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-財報事件,超預期財報,輝達2023年Q1財報驚豔市場,2023-05-24,2023-05-25,營收指引遠超預期50%，引爆全球AI概念股狂潮,https://www.cnbc.com/2023/05/24/nvidia-nvda-earnings-report-q1-2024.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-財報事件,財報地雷,Meta 2022年Q3財報崩盤,2022-10-26,2022-10-27,因資本支出激增及增長放緩，單日市值蒸發2300億美元,https://www.bloomberg.com/news/articles/2022-02-02/meta-set-for-200-billion-wipeout-as-facebook-users-stop-growing,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-財報事件,財報地雷,英特爾2024年Q2財報與展望重挫,2024-08-01,2024-08-02,宣佈裁員與暫停股息，股價單日崩跌超過26%,https://www.cnbc.com/2024/08/01/intel-intc-q2-2024-earnings.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-財報事件,超預期財報,台積電2024年Q1法說會上修AI營收佔比,2024-04-18,2024-04-18,確認AI需求長期健康，帶動台股加權指數重回兩萬點,https://www.reuters.com/technology/tsmcs-q1-profit-beats-estimates-strong-ai-chip-demand-2024-04-18/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-財報事件,財報地雷,蘋果2019年初罕見下修營收指引,2019-01-02,2019-01-03,因中國市場銷售疲軟下修展望，引發全球科技股賣壓,https://www.cnbc.com/2019/01/02/apple-lowers-q1-guidance-citing-china-weakness-iphone-revenue.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市值里程碑,兆元俱樂部,蘋果公司市值首度突破1兆美元,2018-08-02,2018-08-02,美股歷史上首家突破兆元大關的公司,https://www.bloomberg.com/news/articles/2018-08-02/apple-hits-1-trillion-valuation-as-iphone-vindicates-cook,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市值里程碑,兆元俱樂部,微軟市值突破3兆美元,2024-01-24,2024-01-24,受惠於OpenAI合作，市值一度超越蘋果成為全球第一,https://www.reuters.com/technology/microsoft-hits-3-trillion-market-valuation-2024-01-24/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市值里程碑,兆元俱樂部,輝達市值突破3兆美元,2024-06-05,2024-06-05,史上成長最快的兆元公司，反映AI算力的剛性需求,https://www.cnbc.com/2024/06/05/nvidia-passes-3-trillion-market-cap.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市值里程碑,台灣市值紀錄,台積電市值突破20兆台幣,2024-06-19,2024-06-19,創下台股單一公司最高市值紀錄，推升指數創高,https://www.reuters.com/technology/tsmc-market-cap-approaches-1-trillion-ai-optimism-2024-06-19/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市值里程碑,台灣市值紀錄,台股加權指數首度站上兩萬點,2024-03-08,2024-03-08,台股進入新紀元，由半導體族群領銜衝關,https://www.reuters.com/markets/asia/taiwan-stocks-hit-record-high-tech-rally-tsmc-up-2024-03-08/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市值里程碑,台灣市值紀錄,台股加權指數突破1990年歷史高點,2020-07-27,2020-07-27,正式跨越懸掛30年的12682點障礙,https://udn.com/news/story/7251/4734363,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-散戶與投機事件,軋空事件,GameStop散戶軋空機構事件,2021-01-27,2021-01-28,Reddit散戶團結對抗避險基金，股價數日翻倍,https://www.reuters.com/article/idUSKBN29W1B1/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-散戶與投機事件,迷因股,AMC院線成為散戶熱捧迷因股,2021-06-02,2021-06-02,單日股價暴漲95%，散戶熱潮帶動投機氛圍達頂峰,https://www.cnbc.com/2021/06/02/amc-trading-halted-after-stock-doubles.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-散戶與投機事件,短線投機,台灣貨櫃航運族群「航海王」狂潮,2021-01-01,2021-07-31,運價飆漲引發全民買船票，貨運三雄成交量佔比驚人,https://www.ctee.com.tw/news/20210706700078-430201,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-散戶與投機事件,泡沫破裂,1990年台股萬點泡沫破裂,1990-02-12,1990-10-12,從12682點崩跌至2485點，多數散戶資產歸零,https://cnyes.com/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-散戶與投機事件,市場恐慌,2024年8月5日台股史上最大單日跌點,2024-08-05,2024-08-05,單日崩跌1807點，反映日圓套利平倉與衰退擔憂,https://www.reuters.com/markets/asia/taiwan-stocks-tumble-global-tech-rout-hits-tsmc-2024-08-05/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,市場開放,中國A股首度納入MSCI新興市場指數,2018-06-01,2018-06-01,引發區域資金權重重新分配，台股權重受壓,https://www.msci.com/msci-china-a-inclusion,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,美股實施「T+1」結算制度,2024-05-28,2024-05-28,加速資金流轉速度，降低券商對手方風險,https://www.reuters.com/markets/us/us-stock-market-moves-t1-settlement-everything-you-need-know-2024-05-28/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,Rivian上市引發電動車投機潮,2021-11-10,2021-11-10,營收極低但市值破千億美元，標誌EV市場極度樂觀,https://www.cnbc.com/2021/11/10/rivian-ipo-rivn-starts-trading-on-the-nasdaq.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,Coinbase成為首家上市的加密交易所,2021-04-14,2021-04-14,比特幣牛市巔峰的標誌性事件,https://www.reuters.com/technology/cryptocurrency-giant-coinbase-set-blockbuster-direct-listing-2021-04-14/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-財報事件,超預期財報,特斯拉首度達成年度獲利目標,2020-01-29,2020-01-30,證明電動車商業模式可行，股價開啟長期多頭,https://www.cnbc.com/2020/01/29/tesla-tsla-q4-2019-earnings.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,市場開放,台灣QFII制度全面取消,2003-10-02,2003-10-02,簡化外資投資程序，改採登記制，加速國際化,https://www.sfb.gov.tw/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,台股漲跌幅由7%放寬至10%,2015-06-01,2015-06-01,增加市場價格發現功能，與國際市場接軌,https://www.twse.com.tw/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,股票分割,亞馬遜實施20比1股票分割,2022-06-06,2022-06-06,20多年來首次分割，試圖提振低迷股價,https://www.reuters.com/technology/amazon-shareholders-approve-20-for-1-stock-split-2022-05-25/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,股票分割,Google母公司Alphabet實施20比1分割,2022-07-15,2022-07-15,高價科技股分割潮的一環，便利散戶參與,https://www.wsj.com/articles/alphabet-stock-split-what-investors-need-to-know-11657889396,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-財報事件,財報地雷,英特爾7奈米製程延後通報,2020-07-23,2020-07-24,確認半導體領導地位喪失，台積電ADR當日暴漲,https://www.reuters.com/article/idUSKCN24O2Z2/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市值里程碑,兆元俱樂部,沙烏地阿美(Aramco)上市即突破2兆美元,2019-12-11,2019-12-11,全球市值最高能源巨頭，改變全球能源投資佈局,https://www.bloomberg.com/news/articles/2019-12-11/saudi-aramco-shares-jump-10-in-debut-after-record-breaking-ipo,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-散戶與投機事件,短線投機,台灣生技股「基亞」連續跌停事件,2014-07-28,2014-08-15,解盲失敗導致連19天跌停，引發對生技投資風險的反思,https://www.wealth.com.tw/articles/f395669b-8d7d-4b95-a22c-a2f073998f4a,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,市場開放,滬港通正式啟動,2014-11-17,2014-11-17,開啟中國內地與香港市場互聯互通，資金進出更便利,https://www.reuters.com/article/idUSL3N0T713920141117/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,2010年美股閃崩事件(Flash Crash),2010-05-06,2010-05-06,數分鐘內暴跌近千點，引發對高頻交易(HFT)的審查,https://www.sec.gov/news/press/2010/2010-177.htm,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,UPS上市籌資54億美元,1999-11-10,1999-11-10,當時全美最大IPO，反映物流需求隨電商興起,https://www.nytimes.com/1999/11/11/business/ups-offering-the-largest-ever-raises-5.47-billion.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,雪佛龍(Chevron)收購赫斯(Hess),2023-10-23,2023-10-23,能源業大規模整合，應對全球能源轉型挑戰,https://www.reuters.com/markets/deals/chevron-buy-hess-53-billion-stock-2023-10-23/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-財報事件,超預期財報,微軟因Azure增長超預期大漲,2021-10-26,2021-10-27,確立雲端運算作為核心增長引擎，市值挑戰蘋果,https://www.cnbc.com/2021/10/26/microsoft-msft-earnings-q1-2022.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市值里程碑,台灣市值紀錄,台股上市公司總市值突破2兆美元,2021-05-01,2021-05-01,反映台灣在全球科技供應鏈的價值大幅提升,https://www.twse.com.tw/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-散戶與投機事件,軋空事件,福斯汽車(VW)軋空成為短暫全球股王,2008-10-27,2008-10-28,因保時捷增持引發軋空，市值一度超越艾克森美孚,https://www.reuters.com/article/idUSL27181007/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,雷曼兄弟申請破產保護,2008-09-15,2008-09-15,金融海嘯關鍵轉折點，引發全球系統性金融風險,https://www.reuters.com/article/idUSN15510618/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,市場開放,兩岸經濟合作架構協議(ECFA)簽署,2010-06-29,2010-06-29,預期兩岸經貿正常化，帶動資產股與航運股慶祝行情,https://www.reuters.com/article/idUSTOE65R093/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,重大IPO,Snowflake上市創軟體IPO紀錄,2020-09-16,2020-09-16,巴菲特罕見參與IPO投資，引發雲端數據管理熱潮,https://www.cnbc.com/2020/09/16/snowflake-ipo-snow-starts-trading-on-the-nyse.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-財報事件,財報地雷,Netflix訂閱人數首度下滑,2022-04-19,2022-04-20,單日重挫35%，標誌串流市場進入激烈紅海競爭,https://www.cnbc.com/2022/04/19/netflix-nflx-earnings-q1-2022.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市值里程碑,兆元俱樂部,波克夏海瑟威市值突破1兆美元,2024-08-28,2024-08-28,首家非科技類美股公司達成兆元里程碑,https://www.cnbc.com/2024/08/28/berkshire-hathaway-hits-1-trillion-market-cap.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-散戶與投機事件,市場恐慌,319槍擊案導致台股連日跌停,2004-03-22,2004-03-23,政治不確定性引發非理性拋售，指數兩日重挫千點,https://www.chinatimes.com/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,台灣證券交易所正式實施逐筆交易,2020-03-23,2020-03-23,與國際接軌，提高交易執行效率與資訊透明度,https://www.twse.com.tw/zh/page/trading/mechanism/continuous_trading.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-公司行動,股票分割,博通(Broadcom)實施10比1股票分割,2024-07-15,2024-07-15,追隨輝達腳步，高價AI概念股紛紛進行拆股,https://www.investors.com/news/technology/broadcom-stock-split-july-15-2024/,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-財報事件,超預期財報,Meta宣佈首度發放股息,2024-02-01,2024-02-02,成長與利潤並進，單日股價暴漲20%，市值激增2000億美元,https://www.cnbc.com/2024/02/01/meta-announces-first-ever-dividend.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,市場開放,MSCI全面納入台灣市場權重至100%,2005-05-31,2005-05-31,完成長期開放進程，台股正式成為成熟新興市場代表,https://www.msci.com/documents/10199/04d70830-7463-470a-9d6f-706596395b45,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,指數調整,MSCI納入台灣市場,1996-09-01,1996-09-01,資金開始流入台股，提升國際能見度,https://www.bloomberg.com/news/articles/2016-06-15/taiwan-faces-msci-exit-after-two-decades-of-inclusion,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,指數調整,MSCI開始納入中國A股,2018-06-01,2018-06-01,逐步提高中國市場在全球指數中的權重,https://www.msci.com/zh/newsroom/press-release/msci-announces-the-final-list-of-china-a-shares-to-be-included-in-the-msci-china-and-msci-emerging-markets-indexes,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,指數調整,特斯拉納入S&P 500指數,2020-12-21,2020-12-21,引發指數基金被動買入，股價進一步上漲,https://www.cnbc.com/2020/12/21/tesla-is-now-in-the-sp-500.html,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,市場開放,台灣政府逐步開放境外法人機構直接投資台股,1990-01-01,1996-01-01,逐步放寬外資投資台股限制，引入大量國際資本，改善台股市場流動性及公司治理。,https://www.bloomberg.com/news/articles/2021-05-18/taiwan-s-stock-market-is-at-a-tipping-point-that-s-good-news-for-global-investors,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,台灣股市漲跌幅限制從7%放寬至10%,2015-06-01,2015-06-01,增加市場波動性與交易機會，有利於活絡交易，但也提高投資風險。,https://www.chinatimes.com/realtimenews/20150529003893-260410?chdtv,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
-市場結構,交易制度,美國熔斷機制觸發 COVID-19 疫情期間四度觸發熔斷,2020-03-09,2020-03-18,全球市場恐慌性拋售，熔斷機制旨在穩定市場，但初期加劇恐,,,2026-11-01T08:42:45Z,2026-11-01T08:42:45Z
+市場結構,市場開放,台灣開放QFII(合格外國機構投資者)額度,1990-12-28,1996-03-01,逐步開放外資投資台股，引導大量國際資金進入台灣市場，對台股長期發展影響深遠。,https://www.twse.com.tw/zh/page/products/reference/history_policy.html,https://www.taiwan-insurance.com.tw/history.htm,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,美國證券交易委員會(SEC)實施熔斷機制,1997-10-27,1997-10-27,首次因市場劇烈波動觸發熔斷機制，旨在防止市場恐慌性拋售，維持市場穩定。,https://www.sec.gov/rules/concept/s73507/cmaharaj0908.pdf,https://en.wikipedia.org/wiki/Circuit_breaker_(financial_markets)#United_States,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,指數調整,台股首次納入MSCI新興市場指數,1996-09-03,1996-09-03,初步以50%權重納入，引發長期外資流入趨勢,https://www.msci.com/our-solutions/index-profiles/market-classification,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,台灣正式開放外資(QFII)制度,1991-01-01,1991-01-01,開啟台股國際化進程，外資開始成為市場主導力量,https://www.sfb.gov.tw/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台股實施盤中零股交易,2020-10-26,2020-10-26,大幅降低年輕族群與散戶進入門檻，推升高價股流動性,https://www.twse.com.tw/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,美國股市因新冠疫情多次觸發熔斷機制,2020-03-09,2020-03-16,3月內發生4次熔斷，市場極度恐慌後引發無限量QE救市,https://www.cnbc.com/2020/03/16/sp-500-drops-7percent-at-the-open-triggering-another-trading-halt.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,指數調整,特斯拉納入標普500指數,2020-12-21,2020-12-21,引發歷史上最大規模的被動基金調整與買入潮,https://www.reuters.com/article/idUSKBN28V0D7/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,比特幣現貨ETF在美國獲批交易,2024-01-10,2024-01-10,加密貨幣正式進入主流金融體系，吸引機構資金湧入,https://www.reuters.com/technology/us-sec-approves-bitcoin-etfs-historic-move-crypto-2024-01-10/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台灣證所稅爭議引發成交量急凍,2012-04-01,2015-11-17,推動復徵證所稅導致大戶出走，市場出現窒息量,https://www.businesstoday.com.tw/article/category/80392/post/201205240039/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Cisco Systems正式上市,1990-02-16,1990-02-16,互聯網硬體龍頭，定義1990年代科技股牛市,https://www.bloomberg.com/quote/CSCO:US,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Netscape上市引發網際網路熱潮,1995-08-09,1995-08-09,首日股價翻倍，被視為網際網路泡沫的起點,https://www.nytimes.com/1995/08/10/business/company-reports-netscape-s-ipo-is-a-huge-success.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Google以荷蘭式拍賣正式上市,2004-08-19,2004-08-19,打破華爾街承銷慣例，開啟搜尋引擎與AI霸權時代,https://www.reuters.com/article/idUSN19225732/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Facebook正式上市,2012-05-18,2012-05-18,當時規模最大的科技IPO，確立社群媒體估值基準,https://www.cnbc.com/id/47475141,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,阿里巴巴在紐約證交所掛牌上市,2014-09-19,2014-09-19,募資250億美元創全球紀錄，引發中概股投資熱潮,https://www.reuters.com/article/idUSKBN0HE0Y3/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Arm正式在納斯達克重新上市,2023-09-14,2023-09-14,2023年最大規模IPO，反映市場對半導體IP的極高需求,https://www.cnbc.com/2023/09/14/arm-ipo-stock-starts-trading-on-nasdaq.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,蘋果公司實施7比1股票分割,2014-06-09,2014-06-09,降低每股單價吸引散戶，分割後股價持續上漲,https://www.apple.com/newsroom/2014/04/23/Apple-Reports-Second-Quarter-Results/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,輝達實施10比1股票分割,2024-06-07,2024-06-07,股價衝破1200美元後分割，進一步推升AI概念股熱度,https://www.cnbc.com/2024/05/22/nvidia-announces-10-for-1-stock-split-increases-quarterly-dividend.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,特斯拉實施5比1股票分割,2020-08-31,2020-08-31,引發散戶跟風買入，分割後股價短期漲幅驚人,https://www.reuters.com/article/idUSKCN2572X2/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大購併,美國線上(AOL)與時代華納購併案,2000-01-10,2000-01-10,歷史上最大的購併案，被視為網路泡沫巔峰的象徵,https://www.nytimes.com/2000/01/11/business/aol-and-time-warner-to-merge-in-165-billion-stock-transaction.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大購併,博通(Broadcom)完成購併VMware,2023-11-22,2023-11-22,半導體業跨足軟體服務的最大規模收購之一,https://www.reuters.com/technology/broadcom-receives-final-regulatory-approval-complete-vmware-acquisition-2023-11-21/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大購併,迪士尼收購21世紀福斯資產,2019-03-20,2019-03-20,重塑好萊塢與影音串流市場格局，強化IP價值,https://www.cnbc.com/2019/03/20/disney-closes-fox-acquisition.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,超預期財報,輝達2023年Q1財報驚豔市場,2023-05-24,2023-05-25,營收指引遠超預期50%，引爆全球AI概念股狂潮,https://www.cnbc.com/2023/05/24/nvidia-nvda-earnings-report-q1-2024.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,財報地雷,Meta 2022年Q3財報崩盤,2022-10-26,2022-10-27,因資本支出激增及增長放緩，單日市值蒸發2300億美元,https://www.bloomberg.com/news/articles/2022-02-02/meta-set-for-200-billion-wipeout-as-facebook-users-stop-growing,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,財報地雷,英特爾2024年Q2財報與展望重挫,2024-08-01,2024-08-02,宣佈裁員與暫停股息，股價單日崩跌超過26%,https://www.cnbc.com/2024/08/01/intel-intc-q2-2024-earnings.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,超預期財報,台積電2024年Q1法說會上修AI營收佔比,2024-04-18,2024-04-18,確認AI需求長期健康，帶動台股加權指數重回兩萬點,https://www.reuters.com/technology/tsmcs-q1-profit-beats-estimates-strong-ai-chip-demand-2024-04-18/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,財報地雷,蘋果2019年初罕見下修營收指引,2019-01-02,2019-01-03,因中國市場銷售疲軟下修展望，引發全球科技股賣壓,https://www.cnbc.com/2019/01/02/apple-lowers-q1-guidance-citing-china-weakness-iphone-revenue.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,蘋果公司市值首度突破1兆美元,2018-08-02,2018-08-02,美股歷史上首家突破兆元大關的公司,https://www.bloomberg.com/news/articles/2018-08-02/apple-hits-1-trillion-valuation-as-iphone-vindicates-cook,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,微軟市值突破3兆美元,2024-01-24,2024-01-24,受惠於OpenAI合作，市值一度超越蘋果成為全球第一,https://www.reuters.com/technology/microsoft-hits-3-trillion-market-valuation-2024-01-24/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,輝達市值突破3兆美元,2024-06-05,2024-06-05,史上成長最快的兆元公司，反映AI算力的剛性需求,https://www.cnbc.com/2024/06/05/nvidia-passes-3-trillion-market-cap.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,台灣市值紀錄,台積電市值突破20兆台幣,2024-06-19,2024-06-19,創下台股單一公司最高市值紀錄，推升指數創高,https://www.reuters.com/technology/tsmc-market-cap-approaches-1-trillion-ai-optimism-2024-06-19/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,台灣市值紀錄,台股加權指數首度站上兩萬點,2024-03-08,2024-03-08,台股進入新紀元，由半導體族群領銜衝關,https://www.reuters.com/markets/asia/taiwan-stocks-hit-record-high-tech-rally-tsmc-up-2024-03-08/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,台灣市值紀錄,台股加權指數突破1990年歷史高點,2020-07-27,2020-07-27,正式跨越懸掛30年的12682點障礙,https://udn.com/news/story/7251/4734363,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,軋空事件,GameStop散戶軋空機構事件,2021-01-27,2021-01-28,Reddit散戶團結對抗避險基金，股價數日翻倍,https://www.reuters.com/article/idUSKBN29W1B1/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,迷因股,AMC院線成為散戶熱捧迷因股,2021-06-02,2021-06-02,單日股價暴漲95%，散戶熱潮帶動投機氛圍達頂峰,https://www.cnbc.com/2021/06/02/amc-trading-halted-after-stock-doubles.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,短線投機,台灣貨櫃航運族群「航海王」狂潮,2021-01-01,2021-07-31,運價飆漲引發全民買船票，貨運三雄成交量佔比驚人,https://www.ctee.com.tw/news/20210706700078-430201,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,泡沫破裂,1990年台股萬點泡沫破裂,1990-02-12,1990-10-12,從12682點崩跌至2485點，多數散戶資產歸零,https://cnyes.com/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,市場恐慌,2024年8月5日台股史上最大單日跌點,2024-08-05,2024-08-05,單日崩跌1807點，反映日圓套利平倉與衰退擔憂,https://www.reuters.com/markets/asia/taiwan-stocks-tumble-global-tech-rout-hits-tsmc-2024-08-05/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,中國A股首度納入MSCI新興市場指數,2018-06-01,2018-06-01,引發區域資金權重重新分配，台股權重受壓,https://www.msci.com/msci-china-a-inclusion,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,美股實施「T+1」結算制度,2024-05-28,2024-05-28,加速資金流轉速度，降低券商對手方風險,https://www.reuters.com/markets/us/us-stock-market-moves-t1-settlement-everything-you-need-know-2024-05-28/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Rivian上市引發電動車投機潮,2021-11-10,2021-11-10,營收極低但市值破千億美元，標誌EV市場極度樂觀,https://www.cnbc.com/2021/11/10/rivian-ipo-rivn-starts-trading-on-the-nasdaq.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Coinbase成為首家上市的加密交易所,2021-04-14,2021-04-14,比特幣牛市巔峰的標誌性事件,https://www.reuters.com/technology/cryptocurrency-giant-coinbase-set-blockbuster-direct-listing-2021-04-14/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,超預期財報,特斯拉首度達成年度獲利目標,2020-01-29,2020-01-30,證明電動車商業模式可行，股價開啟長期多頭,https://www.cnbc.com/2020/01/29/tesla-tsla-q4-2019-earnings.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,台灣QFII制度全面取消,2003-10-02,2003-10-02,簡化外資投資程序，改採登記制，加速國際化,https://www.sfb.gov.tw/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台股漲跌幅由7%放寬至10%,2015-06-01,2015-06-01,增加市場價格發現功能，與國際市場接軌,https://www.twse.com.tw/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,亞馬遜實施20比1股票分割,2022-06-06,2022-06-06,20多年來首次分割，試圖提振低迷股價,https://www.reuters.com/technology/amazon-shareholders-approve-20-for-1-stock-split-2022-05-25/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,Google母公司Alphabet實施20比1分割,2022-07-15,2022-07-15,高價科技股分割潮的一環，便利散戶參與,https://www.wsj.com/articles/alphabet-stock-split-what-investors-need-to-know-11657889396,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,財報地雷,英特爾7奈米製程延後通報,2020-07-23,2020-07-24,確認半導體領導地位喪失，台積電ADR當日暴漲,https://www.reuters.com/article/idUSKCN24O2Z2/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,沙烏地阿美(Aramco)上市即突破2兆美元,2019-12-11,2019-12-11,全球市值最高能源巨頭，改變全球能源投資佈局,https://www.bloomberg.com/news/articles/2019-12-11/saudi-aramco-shares-jump-10-in-debut-after-record-breaking-ipo,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,短線投機,台灣生技股「基亞」連續跌停事件,2014-07-28,2014-08-15,解盲失敗導致連19天跌停，引發對生技投資風險的反思,https://www.wealth.com.tw/articles/f395669b-8d7d-4b95-a22c-a2f073998f4a,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,滬港通正式啟動,2014-11-17,2014-11-17,開啟中國內地與香港市場互聯互通，資金進出更便利,https://www.reuters.com/article/idUSL3N0T713920141117/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,2010年美股閃崩事件(Flash Crash),2010-05-06,2010-05-06,數分鐘內暴跌近千點，引發對高頻交易(HFT)的審查,https://www.sec.gov/news/press/2010/2010-177.htm,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,UPS上市籌資54億美元,1999-11-10,1999-11-10,當時全美最大IPO，反映物流需求隨電商興起,https://www.nytimes.com/1999/11/11/business/ups-offering-the-largest-ever-raises-5.47-billion.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,雪佛龍(Chevron)收購赫斯(Hess),2023-10-23,2023-10-23,能源業大規模整合，應對全球能源轉型挑戰,https://www.reuters.com/markets/deals/chevron-buy-hess-53-billion-stock-2023-10-23/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,超預期財報,微軟因Azure增長超預期大漲,2021-10-26,2021-10-27,確立雲端運算作為核心增長引擎，市值挑戰蘋果,https://www.cnbc.com/2021/10/26/microsoft-msft-earnings-q1-2022.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,台灣市值紀錄,台股上市公司總市值突破2兆美元,2021-05-01,2021-05-01,反映台灣在全球科技供應鏈的價值大幅提升,https://www.twse.com.tw/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,軋空事件,福斯汽車(VW)軋空成為短暫全球股王,2008-10-27,2008-10-28,因保時捷增持引發軋空，市值一度超越艾克森美孚,https://www.reuters.com/article/idUSL27181007/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,雷曼兄弟申請破產保護,2008-09-15,2008-09-15,金融海嘯關鍵轉折點，引發全球系統性金融風險,https://www.reuters.com/article/idUSN15510618/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,兩岸經濟合作架構協議(ECFA)簽署,2010-06-29,2010-06-29,預期兩岸經貿正常化，帶動資產股與航運股慶祝行情,https://www.reuters.com/article/idUSTOE65R093/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Snowflake上市創軟體IPO紀錄,2020-09-16,2020-09-16,巴菲特罕見參與IPO投資，引發雲端數據管理熱潮,https://www.cnbc.com/2020/09/16/snowflake-ipo-snow-starts-trading-on-the-nyse.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,財報地雷,Netflix訂閱人數首度下滑,2022-04-19,2022-04-20,單日重挫35%，標誌串流市場進入激烈紅海競爭,https://www.cnbc.com/2022/04/19/netflix-nflx-earnings-q1-2022.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,波克夏海瑟威市值突破1兆美元,2024-08-28,2024-08-28,首家非科技類美股公司達成兆元里程碑,https://www.cnbc.com/2024/08/28/berkshire-hathaway-hits-1-trillion-market-cap.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,市場恐慌,319槍擊案導致台股連日跌停,2004-03-22,2004-03-23,政治不確定性引發非理性拋售，指數兩日重挫千點,https://www.chinatimes.com/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台灣證券交易所正式實施逐筆交易,2020-03-23,2020-03-23,與國際接軌，提高交易執行效率與資訊透明度,https://www.twse.com.tw/zh/page/trading/mechanism/continuous_trading.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,博通(Broadcom)實施10比1股票分割,2024-07-15,2024-07-15,追隨輝達腳步，高價AI概念股紛紛進行拆股,https://www.investors.com/news/technology/broadcom-stock-split-july-15-2024/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,超預期財報,Meta宣佈首度發放股息,2024-02-01,2024-02-02,成長與利潤並進，單日股價暴漲20%，市值激增2000億美元,https://www.cnbc.com/2024/02/01/meta-announces-first-ever-dividend.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,MSCI全面納入台灣市場權重至100%,2005-05-31,2005-05-31,完成長期開放進程，台股正式成為成熟新興市場代表,https://www.msci.com/documents/10199/04d70830-7463-470a-9d6f-706596395b45,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,指數調整,MSCI納入台灣市場,1996-09-01,1996-09-01,資金開始流入台股，提升國際能見度,https://www.bloomberg.com/news/articles/2016-06-15/taiwan-faces-msci-exit-after-two-decades-of-inclusion,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,指數調整,MSCI開始納入中國A股,2018-06-01,2018-06-01,逐步提高中國市場在全球指數中的權重,https://www.msci.com/zh/newsroom/press-release/msci-announces-the-final-list-of-china-a-shares-to-be-included-in-the-msci-china-and-msci-emerging-markets-indexes,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,指數調整,特斯拉納入S&P 500指數,2020-12-21,2020-12-21,引發指數基金被動買入，股價進一步上漲,https://www.cnbc.com/2020/12/21/tesla-is-now-in-the-sp-500.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,台灣政府逐步開放境外法人機構直接投資台股,1990-01-01,1996-01-01,逐步放寬外資投資台股限制，引入大量國際資本，改善台股市場流動性及公司治理。,https://www.bloomberg.com/news/articles/2021-05-18/taiwan-s-stock-market-is-at-a-tipping-point-that-s-good-news-for-global-investors,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台灣股市漲跌幅限制從7%放寬至10%,2015-06-01,2015-06-01,增加市場波動性與交易機會，有利於活絡交易，但也提高投資風險。,https://www.chinatimes.com/realtimenews/20150529003893-260410?chdtv,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,美國熔斷機制觸發 COVID-19 疫情期間四度觸發熔斷,2020-03-09,2020-03-18,全球市場恐慌性拋售，熔斷機制旨在穩定市場，但初期加劇恐,,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,台灣證券交易所開放外資投資台灣股市,1990-12-24,1990-12-24,台灣股市逐步與國際接軌，吸引外資流入,https://money.udn.com/money/story/11799/4245648,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,美國那斯達克市場實施新交易規則，旨在提高市場透明度和公平性,1997-01-01,1997-01-01,回應市場操縱指控，改變交易商報價方式,https://www.wsj.com/articles/nasdaq-adopts-new-trading-rules-1002206778,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Google (GOOG) 首次公開募股,2004-08-19,2004-08-19,網路搜尋巨頭上市，開啟新一輪科技股熱潮,https://www.google.com/finance/quote/GOOG:NASDAQ?window=MAX,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Facebook (META) 首次公開募股,2012-05-18,2012-05-18,社交媒體巨頭上市，儘管初期表現不佳但長期看好社群媒體商業模式,https://www.nytimes.com/2012/05/19/business/facebook-stock-sale-brings-millions-to-investors.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,Apple (AAPL) 7比1股票分割,2014-06-09,2014-06-09,降低每股價格，增加散戶投資者的可及性，股價隨後持續上漲,https://www.apple.com/newsroom/2014/04/23Apple-Announces-Second-Quarter-Results/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,Apple (AAPL) 首次達到1兆美元市值,2018-08-02,2018-08-02,首家美國上市公司市值突破萬億美元，標誌著科技巨頭時代的到來,https://www.cnbc.com/2018/08/02/apple-hits-1-trillion-market-cap.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,指數調整,MSCI 將中國A股納入其全球指數,2018-06-01,2018-09-01,引導大量國際資金流入中國股市，改變全球新興市場指數結構,https://www.msci.com/news-release/msci-will-add-china-a-shares-to-its-indices,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,美國股市熔斷機制啟動 (COVID-19引發),2020-03-09,2020-03-09,疫情爆發引發市場恐慌，道瓊指數單日大跌，觸發熔斷機制,https://www.cnbc.com/2020/03/09/stock-market-circuit-breaker-triggered-how-it-works.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,美國股市多次觸發熔斷機制 (COVID-19引發),2020-03-12,2020-03-12,疫情蔓延及油價暴跌再次引發市場恐慌，熔斷機制再次啟動,https://www.cnbc.com/2020/03/12/stocks-fall-after-circuit-breaker-triggered-at-open-futures-down.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,Tesla (TSLA) 5比1股票分割,2020-08-31,2020-08-31,降低每股價格，吸引更多散戶投資，分割後股價持續強勁上漲,https://ir.tesla.com/press-release/tesla-announces-five-for-one-stock-split,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,Apple (AAPL) 4比1股票分割,2020-08-31,2020-08-31,降低每股價格，提高股票流動性，進一步推升股價,https://www.apple.com/newsroom/2020/07/apple-announces-third-quarter-results/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,軋空事件,GameStop (GME) 軋空事件,2021-01-26,2021-01-29,Reddit散戶集體推高股價，導致對沖基金蒙受巨額損失，引發市場廣泛關注,https://www.wsj.com/articles/gamestop-stock-surge-11611762744,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,迷因股,AMC Entertainment (AMC) 迷因股熱潮,2021-06-02,2021-06-02,繼GME之後，AMC成為散戶投資者的追捧對象，股價飆升,https://www.cnbc.com/2021/06/02/amc-shares-soar-more-than-100percent-to-reach-new-all-time-high.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,Microsoft (MSFT) 達到2兆美元市值,2021-06-22,2021-06-22,疫情期間雲端服務需求激增，推動微軟市值突破2萬億,https://www.bloomberg.com/news/articles/2021-06-22/microsoft-hits-2-trillion-value-as-cloud-demand-bolsters-growth,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,NVIDIA (NVDA) 4比1股票分割,2021-07-20,2021-07-20,降低每股價格，增加流動性，吸引更多投資者，為後續AI浪潮做準備,https://nvidianews.nvidia.com/news/nvidia-announces-four-for-one-stock-split-effective-july-20-2021,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,台灣市值紀錄,台積電 (TSM) 市值突破新台幣15兆元,2021-01-20,2021-01-20,全球晶圓代工龍頭持續擴大領先地位，市值創新高,https://www.wealth.com.tw/articles/f3fcf2f4-7e9a-4c9f-85f0-67a6d96e54ee,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,財報地雷,Meta Platforms (META) Q3 2022 財報大幅不及預期,2022-10-26,2022-10-27,元宇宙投入過大、廣告業務受阻，導致股價單日暴跌24%以上,https://www.cnbc.com/2022/10/26/meta-earnings-q3-2022.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,Apple (AAPL) 首次達到3兆美元市值,2022-01-03,2022-01-03,強勁的產品生態系統和服務收入推動蘋果成為首家達到3萬億市值的公司,https://www.bloomberg.com/news/articles/2022-01-03/apple-touches-3-trillion-market-value-to-extend-record-run,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大購併,Broadcom (AVGO) 宣布收購VMware (VMW),2022-05-26,2023-11-22,科技領域的重大併購案，重塑雲端軟體和硬體格局,https://www.bloomberg.com/news/articles/2022-05-26/broadcom-agrees-to-buy-vmware-for-about-61-billion-in-cash-stock,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,超預期財報,NVIDIA (NVDA) Q1 2023 財報大幅超越預期,2023-05-24,2023-05-25,AI晶片需求爆發，財報數據震驚市場，引領AI股全面狂飆，股價單日飆升24%以上,https://www.cnbc.com/2023/05/24/nvidia-nvda-earnings-report-q1-2024.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,ARM Holdings (ARM) 首次公開募股,2023-09-14,2023-09-14,全球領先的晶片設計公司上市，吸引全球科技投資者關注,https://www.bloomberg.com/news/articles/2023-09-14/arm-ipo-soars-in-trading-debut-after-pricing-at-top-of-range,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,NVIDIA (NVDA) 首次達到1兆美元市值,2023-05-30,2023-05-30,AI晶片需求激增，推動NVIDIA市值首次突破萬億美元,https://www.cnbc.com/2023/05/30/nvidia-hits-1-trillion-market-cap.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,NVIDIA (NVDA) 首次達到2兆美元市值,2024-02-23,2024-02-23,AI熱潮持續推動NVIDIA市值在短時間內突破2萬億美元大關,https://www.cnbc.com/2024/02/23/nvidia-market-cap-crosses-2-trillion.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,股票分割,NVIDIA (NVDA) 10比1股票分割,2024-06-07,2024-06-07,降低每股價格，提高股票的吸引力和流動性，進一步鞏固其在AI市場的領導地位,https://nvidianews.nvidia.com/news/nvidia-announces-ten-for-one-stock-split-effective-june-7-2024,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,超預期財報,NVIDIA (NVDA) Q4 2024 財報再次大幅超越預期,2024-02-21,2024-02-22,AI熱潮持續，NVIDIA財報再次超乎市場想像，股價盤後大漲15%以上，帶動全球股市上揚,https://www.cnbc.com/2024/02/21/nvidia-nvda-earnings-report-q4-2024.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,NVIDIA (NVDA) 首次達到3兆美元市值,2024-06-05,2024-06-05,憑藉在AI晶片領域的絕對優勢，NVIDIA市值迅速攀升至3萬億美元，超越蘋果成為全球第二大公司,https://www.cnbc.com/2024/06/05/nvidia-market-cap-crosses-3-trillion.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,上海證券交易所推出科創板,2019-06-13,2019-07-22,旨在支持中國科技創新企業發展，採用更寬鬆的上市條件,https://www.bloomberg.com/news/articles/2019-07-22/china-s-nasdaq-style-tech-board-starts-with-soaring-gains,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,指數調整,台灣加權指數成分股調整，納入更多科技股,202X-XX-XX,202X-XX-XX,反映台灣產業結構變化，科技股權重增加,需要具體調整日期,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,阿里巴巴 (BABA) 首次公開募股 (NYSE),2014-09-19,2014-09-19,當時史上最大IPO，中國電商巨頭進軍國際資本市場,https://www.bloomberg.com/news/articles/2014-09-19/alibaba-s-historic-ipo-by-the-numbers,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,台灣市值紀錄,台積電 (TSM) 市值超越三星電子,2020-07-28,2020-07-28,鞏固其全球半導體龍頭地位，反映其在先進製程的獨特優勢,https://www.bloomberg.com/news/articles/2020-07-28/tsmc-market-value-surpasses-samsung-as-demand-for-chips-soars,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,財報地雷,Intel (INTC) Q3 2022 財報不及預期並下修展望,2022-10-27,2022-10-28,PC市場疲軟及數據中心競爭加劇，導致股價大幅下跌,https://www.cnbc.com/2022/10/27/intel-intc-earnings-report-q3-2022.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台灣證券交易時間延長至下午1點半,2014-01-02,2014-01-02,為與國際接軌，提高市場交易效率和流動性,https://www.bloomberg.com/news/articles/2013-12-30/taiwan-to-extend-stock-market-trading-hours-from-jan-2,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台灣當沖交易稅率減半實施,2017-04-28,2024-12-31,為活絡台股量能，吸引投資人進行短線交易，提振市場成交量,https://www.bloomberg.com/news/articles/2017-04-27/taiwan-cuts-day-trading-tax-in-bid-to-boost-stock-market-turnover,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大M&A,Disney (DIS) 收購 21st Century Fox 資產,2017-12-14,2019-03-20,娛樂產業的巨大整合，加強迪士尼在內容和分發領域的實力,https://www.bloomberg.com/news/articles/2017-12-14/disney-to-buy-fox-assets-in-52-4-billion-deal-to-expand-empire,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,美國證券交易委員會(SEC)實施新規定，強制所有在美國上市的股票報價使用小數點而非分數,2001-01-29,2001-01-29,提高市場透明度與效率，減少交易成本,https://www.sec.gov/news/press/2000-179.txt,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,Amazon (AMZN) 首次達到1兆美元市值,2018-09-04,2018-09-04,電商與雲端服務巨頭的崛起，緊隨蘋果之後突破萬億大關,https://www.cnbc.com/2018/09/04/amazon-market-cap-hits-1-trillion.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,Alphabet (GOOGL) 首次達到1兆美元市值,2020-01-16,2020-01-16,搜尋引擎與廣告業務的持續增長，使其躋身萬億市值俱樂部,https://www.bloomberg.com/news/articles/2020-01-16/alphabet-joins-apple-and-microsoft-in-1-trillion-club,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,深港通正式啟動,2016-12-05,2016-12-05,進一步深化內地與香港股票市場互聯互通，擴大交易範圍,https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Shenzhen/About-Shenzhen-Connect,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,可口可樂(KO) 裝瓶業務可口可樂歐洲夥伴(CCEP) 上市 (歐洲),2016-05-28,2016-05-28,歐洲飲料市場的重大整合與上市,https://www.ccep.com/news/ccep-begins-trading,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,台灣市值紀錄,台積電 (TSM) 市值突破新台幣20兆元,2024-03-08,2024-03-08,AI晶片需求推動台積電股價屢創新高，持續創造台灣股市紀錄,https://www.wealth.com.tw/articles/e4cfeb00-1c39-4d62-a567-0c7f45c99320,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,財報地雷,Netflix (NFLX) 訂戶數首次下滑,2022-04-19,2022-04-20,流媒體競爭加劇，訂戶增長停滯，導致股價單日暴跌35%以上,https://www.cnbc.com/2022/04/19/netflix-nflx-earnings-report-q1-2022.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,迷因股,Bed Bath & Beyond (BBBY) 迷因股事件,2022-08-16,2022-08-18,受Reddit社群推動，股價一度暴漲，隨後因財務問題而暴跌,https://www.cnbc.com/2022/08/17/bed-bath-beyond-shares-soar-again-as-retail-traders-pile-in.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大M&A,Microsoft (MSFT) 宣布收購 Activision Blizzard (ATVI),2022-01-18,2023-10-13,史上最大遊戲公司收購案，重塑遊戲產業格局，面臨多國監管審查,https://news.microsoft.com/press-release/microsoft-to-acquire-activision-blizzard/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Snap (SNAP) 首次公開募股,2017-03-02,2017-03-02,社交媒體應用Snapchat母公司上市，市場對其增長潛力抱有期待,https://www.cnbc.com/2017/03/02/snap-ipo-trading-begins-on-nyse.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台灣股市實施漲跌幅10%限制,2015-06-01,2015-06-01,從7%放寬至10%，提高市場彈性與波動性,https://www.wealth.com.tw/articles/5815615d-0453-485c-a55d-b088b9dd6327,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,指數調整,台灣加權指數權重調整 (定期/不定期),每年多次,每年多次,定期根據市值和流動性調整成分股權重，影響被動式基金配置,https://www.twse.com.tw/zh/indices/indexComposition.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,台灣開放陸資直接投資台股,2009-06-30,2009-06-30,進一步擴大台股對境外資金的開放程度,https://money.udn.com/money/story/5607/732525,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,超預期財報,TSMC (TSM) 2020年Q4財報表現強勁,2021-01-14,2021-01-14,疫情期間遠距辦公和5G需求推動晶片出貨量大增，股價強勢上漲,https://www.bloomberg.com/news/articles/2021-01-14/tsmc-beats-estimates-on-chip-boom-as-u-s-sanctions-help,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,Tesla (TSLA) 首次達到1兆美元市值,2021-10-25,2021-10-25,電動汽車市場領軍者的重要里程碑，預示電動車產業的巨大潛力,https://www.cnbc.com/2021/10/25/tesla-tsla-hits-1-trillion-market-cap.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Coinbase (COIN) 直接上市,2021-04-14,2021-04-14,美國最大加密貨幣交易平台上市，標誌著加密資產市場進入主流金融視野,https://www.bloomberg.com/news/articles/2021-04-14/coinbase-to-list-on-nasdaq-in-key-milestone-for-crypto,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,指數調整,台灣證交所推出富櫃200指數,2004-01-20,2004-01-20,為反映上櫃市場整體表現，提供投資人更多元化的投資工具,https://www.tpex.org.tw/web/stock/i_index/idx_info/index_intro.php?idx_id=005,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大M&A,AT&T (T) 收購 Time Warner (TWX),2016-10-22,2018-06-14,電信巨頭與內容巨頭的結合，旨在打造垂直整合的媒體帝國，但隨後分拆,https://www.bloomberg.com/news/articles/2016-10-22/at-t-reaches-deal-to-buy-time-warner-for-more-than-80-billion,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,財報地雷,General Electric (GE) Q3 2017 財報不及預期,2017-10-20,2017-10-20,工業巨頭的財務困境浮現，股價大幅下跌，標誌著其輝煌時期的結束,https://www.cnbc.com/2017/10/20/ge-q3-2017-earnings.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,市場開放,中國A股通納入MSCI新興市場指數,2017-06-20,2017-06-20,逐步將中國A股市場納入全球主要指數，吸引國際資本,https://www.msci.com/news-release/msci-to-include-china-a-shares-in-msci-emerging-markets-index,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Uber (UBER) 首次公開募股,2019-05-10,2019-05-10,全球最大的叫車服務公司上市，儘管虧損但市場對其科技平台抱有期待,https://www.cnbc.com/2019/05/10/uber-ipo-begins-trading-on-nyse.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,Rivian (RIVN) 首次公開募股,2021-11-10,2021-11-10,電動卡車和SUV製造商上市，成為當時美國最大IPO，反映對電動車新創的高度熱情,https://www.cnbc.com/2021/11/10/rivian-ipo-stock-begins-trading.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+散戶與投機事件,迷因股,Dogecoin (DOGE) 迷因幣熱潮,2021-05-08,2021-05-08,埃隆·馬斯克等名人推動，狗狗幣作為迷因幣暴漲，引發廣泛投機,https://www.cnbc.com/2021/05/08/dogecoin-price-history.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,超預期財報,Amazon (AMZN) Q4 2021 財報大超預期並提高Prime訂閱費,2022-02-03,2022-02-04,儘管營收增長放緩，但AWS雲服務強勁和Prime提價推動股價大幅上漲,https://www.cnbc.com/2022/02/03/amazon-amzn-earnings-q4-2021.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台灣實施個股逐筆交易制度,2020-03-23,2020-03-23,提供更即時的交易資訊和更公平的交易機會，與國際主要股市接軌,https://www.twse.com.tw/zh/news/newsDetail/b374d6c4-b789-498c-8431-15cf9f54807a,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市值里程碑,兆元俱樂部,Google (GOOGL) 首次達到2兆美元市值,2021-11-08,2021-11-08,廣告和雲端業務持續強勁增長，使其成為少數突破2萬億市值的公司,https://www.cnbc.com/2021/11/08/google-parent-alphabet-market-cap-crosses-2-trillion.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,指數調整,MSCI台灣指數調整，台積電權重持續增加,每年多次,每年多次,反映台積電在全球半導體產業的核心地位，吸引被動式資金配置,https://www.msci.com/msci-taiwan-index,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大IPO,TSMC (TSM) 在美國紐約證券交易所掛牌ADR,1997-10-08,1997-10-08,台積電進入國際資本市場，提升國際知名度和資金募集能力,https://www.bloomberg.com/news/articles/1997-10-08/tsmc-adr-to-begin-trading-on-nyse-today,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台灣股市現股當沖標的擴大至所有集中市場上市櫃股票,2014-07-01,2014-07-01,為提升市場流動性，增加投資人操作彈性，但同時也增加投機風險,https://www.twse.com.tw/zh/news/newsDetail/28362672-031e-450f-a494-0f2c4146a47a,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+財報事件,財報地雷,GE (GE) 宣布大幅削減股息,2018-10-30,2018-10-30,為解決財務困境，進一步打擊投資者信心，股價持續探底,https://www.cnbc.com/2018/10/30/ge-announces-massive-dividend-cut.html,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+公司行動,重大M&A,埃克森美孚 (XOM) 與美孚 (MOB) 合併,1999-11-30,1999-11-30,史上最大的企業合併案之一，創建全球最大石油公司,https://money.cnn.com/1999/11/30/news/companies/exxon_mobil/,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
+市場結構,交易制度,台灣股市實施盤中零股交易,2020-10-26,2020-10-26,降低散戶投資門檻，增加投資彈性，活絡市場交易,https://www.twse.com.tw/zh/news/newsDetail/ff33d700-0e12-40b2-8495-257a31b40974,,2026-12-01T18:32:58Z,2026-12-01T18:32:58Z
